@@ -3,4 +3,4 @@ artifactName: vault
 source:
   helm:
     registry: https://helm.releases.hashicorp.com
-    version: 0.34.1
+    version: 0.35.0
