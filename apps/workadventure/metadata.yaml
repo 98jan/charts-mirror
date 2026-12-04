@@ -4,4 +4,4 @@ artifactName: workadventure
 source:
   helm:
     registry: https://charts.workadventu.re/
-    version: v1.35.2
+    version: v1.35.3
