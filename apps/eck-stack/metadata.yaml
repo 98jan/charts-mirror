@@ -3,4 +3,4 @@ artifactName: eck-stack
 source:
   helm:
     registry: https://helm.elastic.co
-    version: 0.20.0
+    version: 0.21.0
